@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+dataset/
+PlantVillage/
+
+model/crop_weights.weights.h5
+crop_weights.weights.h5
+
+static/uploads/
+
+.ipynb_checkpoints/
